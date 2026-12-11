@@ -1,0 +1,19 @@
+{
+  "name": "api-praias-ceara",
+  "version": "1.0.0",
+  "description": "API de praias do Ceará construída com Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["express", "api", "praias", "ceara"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
