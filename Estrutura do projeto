@@ -1,0 +1,6 @@
+api-praias-ceara/
+├── index.js
+├── package.json
+├── package-lock.json   (gerado pelo npm install)
+├── .gitignore
+└── README.md
